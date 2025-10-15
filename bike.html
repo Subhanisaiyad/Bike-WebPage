@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegendaryRides</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <link rel="stylesheet" href="bike.css">
+</head>
+<body>
+
+    <nav>
+        <h1 onclick="showPage('Home')">LegendaryRides</h1>
+        <ul id="menu">
+            <li onclick="showPage('Royal Enfield')">Royal Enfield</li>
+            <li onclick="showPage('Jawa')">Jawa</li>
+            <li onclick="showPage('Triumph')">Triumph</li>
+            <li onclick="showPage('Harley')">Harley-Davidson</li>
+        </ul>
+        <div class="burger" id="burger-menu">
+            <span class="line1"></span>
+            <span class="line2"></span>
+            <span class="line3"></span>
+        </div>
+    </nav>
+    
+    <div class="controls-container" id="controlsContainer" style="display: none;">
+        <div class="search-wrapper">
+            <i class="fas fa-search"></i>
+            <input type="text" id="searchInput" placeholder="Search by bike name...">
+        </div>
+        <div class="sort-wrapper">
+            <label for="sortOptions">Sort by Price:</label>
+            <select id="sortOptions">
+                <option value="default">Default</option>
+                <option value="low-to-high">Low to High</option>
+                <option value="high-to-low">High to Low</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="container" id="content">
+        </div>
+
+    <div class="modal" id="bikeModal">
+        <div class="modal-content" id="modalContent">
+            <button class="close-btn" onclick="closeModal()">×</button>
+            </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <h2>LegendaryRides</h2>
+                <p>"Two Wheels, Endless Journeys. Discover Your Freedom."</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li onclick="showPage('Home')">Home</li>
+                    <li onclick="showPage('Royal Enfield')">Royal Enfield</li>
+                    <li onclick="showPage('Jawa')">Jawa</li>
+                    <li onclick="showPage('Triumph')">Triumph</li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 LegendaryRides. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="bike.js"></script>
+    
+</body>
+</html>
